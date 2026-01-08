@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
     <device id="retina6_9" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
@@ -48,7 +48,7 @@
                                                                 <rect key="frame" x="0.0" y="0.0" width="109.33333333333333" height="100.33333333333333"/>
                                                                 <color key="backgroundColor" red="0.58970399216516145" green="0.67130659303307894" blue="0.77803508215343831" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
-                                                                <buttonConfiguration key="configuration" style="plain" title="Clear"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="Clear" cornerStyle="small"/>
                                                                 <connections>
                                                                     <action selector="operatorPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="KYt-Ag-XY0"/>
                                                                 </connections>
@@ -57,7 +57,7 @@
                                                                 <rect key="frame" x="110.33333333333334" y="0.0" width="109.33333333333334" height="100.33333333333333"/>
                                                                 <color key="backgroundColor" red="0.58970399216516145" green="0.67130659303307894" blue="0.77803508215343831" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
-                                                                <buttonConfiguration key="configuration" style="plain" title="+/-"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="+/-" cornerStyle="small"/>
                                                                 <connections>
                                                                     <action selector="operatorPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Quw-Ad-Nad"/>
                                                                 </connections>
@@ -66,7 +66,7 @@
                                                                 <rect key="frame" x="220.66666666666663" y="0.0" width="109" height="100.33333333333333"/>
                                                                 <color key="backgroundColor" red="0.58970399216516145" green="0.67130659303307894" blue="0.77803508215343831" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                                                 <state key="normal" title="Button"/>
-                                                                <buttonConfiguration key="configuration" style="plain" title="%"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="%" cornerStyle="small"/>
                                                                 <connections>
                                                                     <action selector="operatorPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="6FR-OP-Qpf"/>
                                                                 </connections>
@@ -244,7 +244,7 @@
                                                 </constraints>
                                             </stackView>
                                         </subviews>
-                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <color key="backgroundColor" systemColor="tableCellPlainBackgroundColor"/>
                                         <constraints>
                                             <constraint firstAttribute="bottom" secondItem="N9w-rW-0t3" secondAttribute="bottom" id="8pW-YE-RKh"/>
                                             <constraint firstItem="N9w-rW-0t3" firstAttribute="leading" secondItem="kUJ-Zf-6GX" secondAttribute="leading" id="GzJ-ov-YnV"/>
@@ -276,6 +276,9 @@
     </scenes>
     <resources>
         <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="tableCellPlainBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
     </resources>
